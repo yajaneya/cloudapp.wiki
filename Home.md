@@ -13,7 +13,7 @@
 
 Вот так выглядит клиентская часть программы:
 
-![рис.1. Интерфейс программы клиента](https://github.com/yajaneya/cloudapp/blob/main/imgwiki/img1.png)
+![рис.1. Интерфейс программы клиента](https://github.com/yajaneya/cloudapp/blob/work/imgwiki/img1.png)
 
 
 Кнопка "_**Войти**_" служит для авторизации.
